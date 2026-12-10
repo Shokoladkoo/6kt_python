@@ -23,3 +23,6 @@ Swagger: http://localhost:8000/docs
 3. Add PostgreSQL и Redis; в Variables веб-сервиса: DATABASE_URL, REDIS_URL (ссылки на плагины), SECRET_KEY, CORS_ORIGINS.
 4. Для воркера — второй сервис из того же репо со Start Command: `celery -A app.celery_app.celery worker --loglevel=info`.
 5. Settings → Networking → Generate Domain — это публичный адрес.
+
+##https://sixkt-python.onrender.com/docs
+##https://sixkt-python.onrender.com/health
