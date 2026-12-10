@@ -1,0 +1,12 @@
+from alembic import context
+
+from app import models  # noqa: F401
+from app.config import settings
+from app.database import Base, engine
+
+target_metadata = Base.metadata
+
+with engine.connect() as conn:
+    context.configure(connection=conn, target_metadata=target_metadata)
+    with context.begin_transaction():
+        context.run_migrations()

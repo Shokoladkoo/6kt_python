@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+alembic
+pyjwt
+bcrypt
+python-multipart
+slowapi
+celery
+redis
+pydantic-settings
+pytest
+httpx
