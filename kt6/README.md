@@ -24,5 +24,6 @@ Swagger: http://localhost:8000/docs
 4. Для воркера — второй сервис из того же репо со Start Command: `celery -A app.celery_app.celery worker --loglevel=info`.
 5. Settings → Networking → Generate Domain — это публичный адрес.
 
-##https://sixkt-python.onrender.com/docs
-##https://sixkt-python.onrender.com/health
+## 
+https://sixkt-python.onrender.com/docs
+https://sixkt-python.onrender.com/health
